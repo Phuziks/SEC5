@@ -1,0 +1,11 @@
+.idea/
+cmake-build-*/
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+*.exe
+*.obj
+*.o
+*.a
+*.lib
